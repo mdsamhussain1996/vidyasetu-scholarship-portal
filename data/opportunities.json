@@ -112,7 +112,7 @@
     "deadline": "2026-12-15",
     "deadlineText": "Closes 15 Dec 2026",
     "recurring": true,
-    "status": "needs-review",
+    "status": "open",
     "officialLink": "https://online-inspire.gov.in/Content/GuidelineSHE",
     "sourceUrl": "https://online-inspire.gov.in",
     "documentsRequired": [
@@ -563,7 +563,7 @@
     "deadline": "2027-03-15",
     "deadlineText": "Closing 15 Mar 2027",
     "recurring": true,
-    "status": "needs-review",
+    "status": "open",
     "officialLink": "https://pgscholarship.aicte-india.org/",
     "sourceUrl": "https://pgscholarship.aicte-india.org",
     "documentsRequired": [
@@ -8853,11 +8853,11 @@
     },
     "eligibility": "Enrolled in Bachelor or Master programme in Computer Science or Life Sciences with top 10% class rank.",
     "incomeLimitINR": null,
-    "openDate": "2026-09-15",
-    "deadline": "2026-11-29",
-    "deadlineText": "SRP: 15 Nov 2026 | Summer@EPFL IC: 29 Nov 2026",
+    "openDate": null,
+    "deadline": null,
+    "deadlineText": "Expected next round (SRP: 15 Nov 2026 | Summer@EPFL IC: 29 Nov 2026)",
     "recurring": true,
-    "status": "open",
+    "status": "upcoming",
     "officialLink": "https://www.epfl.ch",
     "sourceUrl": "https://www.epfl.ch",
     "documentsRequired": [
@@ -8881,7 +8881,7 @@
     "lastVerified": "2026-10-12",
     "verifiedBy": "auto",
     "confidence": 0.9,
-    "dateConfidence": "confirmed",
+    "dateConfidence": "expected",
     "guidelinesLink": null,
     "evidence": "EPFL Summer Research Fellowship Summer 2027: Life Sciences SRP deadline Nov 15, 2026; Summer@EPFL IC deadline Nov 29, 2026."
   },
