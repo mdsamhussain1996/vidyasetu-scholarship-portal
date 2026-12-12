@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-11T18:29:25.107889",
-  "lastVerifiedDate": "2026-12-11",
+  "lastRun": "2026-12-12T17:08:13.903532",
+  "lastVerifiedDate": "2026-12-12",
   "total": 186,
   "india": 125,
   "abroad": 61,
@@ -20,6 +20,6 @@
   "updatedLastRun": 0,
   "archivedLastRun": 0,
   "checkedSourcesCount": 30,
-  "changedSourcesCount": 11,
+  "changedSourcesCount": 9,
   "confidenceAverage": 0.7
 }
