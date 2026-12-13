@@ -112,7 +112,7 @@
     "deadline": "2026-12-15",
     "deadlineText": "Closes 15 Dec 2026",
     "recurring": true,
-    "status": "open",
+    "status": "needs-review",
     "officialLink": "https://online-inspire.gov.in/Content/GuidelineSHE",
     "sourceUrl": "https://online-inspire.gov.in",
     "documentsRequired": [
