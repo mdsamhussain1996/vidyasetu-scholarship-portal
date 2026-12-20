@@ -112,7 +112,7 @@
     "deadline": null,
     "deadlineText": "Expected next round (Closes 15 Dec 2026)",
     "recurring": true,
-    "status": "upcoming",
+    "status": "needs-review",
     "officialLink": "https://online-inspire.gov.in/Content/GuidelineSHE",
     "sourceUrl": "https://online-inspire.gov.in",
     "documentsRequired": [
@@ -10136,69 +10136,6 @@
       "Drones",
       "Robotics",
       "Aerospace"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
-    "id": "iitg-project-associate-renewable-biofuels",
-    "title": "Project Associate I - Catalytic Conversion of Biomass to Aviation Fuel",
-    "section": "india",
-    "country": "India",
-    "state": "Assam",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Chemical Engineering",
-      "Biotechnology",
-      "Chemistry",
-      "Petrochemicals"
-    ],
-    "targetGroup": [
-      "All Candidates"
-    ],
-    "fundingAmount": "₹31,000/month + 16% HRA (₹35,000 with GATE/NET)",
-    "amountValINR": 35960,
-    "provider": {
-      "name": "Indian Institute of Technology Guwahati (R&D IITG)",
-      "kind": "university",
-      "slug": "iit-guwahati",
-      "website": "https://www.iitg.ac.in"
-    },
-    "eligibility": "M.Tech in Chemical Engineering / Biochemical Engineering or M.Sc in Chemistry with minimum 60% aggregate.",
-    "incomeLimitINR": null,
-    "openDate": "2026-09-30",
-    "deadline": "2026-10-20",
-    "deadlineText": "Closes 20 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.iitg.ac.in/rnd/recruitment",
-    "guidelinesLink": "https://www.iitg.ac.in/rnd/",
-    "sourceUrl": "https://www.iitg.ac.in/rnd/recruitment",
-    "evidence": "IIT Guwahati R&D Section notification for Project Associate I under DBT/BioNEST Biofuel Mission. Last date 20 Oct 2026.",
-    "documentsRequired": [
-      "CV",
-      "Academic Marksheets",
-      "ID Proof",
-      "Experience Letters (if any)"
-    ],
-    "applicationProcess": [
-      "Download recruitment form from IITG R&D portal.",
-      "Send filled form along with CV to PI email before the deadline.",
-      "Online interview will be scheduled."
-    ],
-    "tags": [
-      "Project Associate",
-      "IIT Guwahati",
-      "Biofuels",
-      "Chemical Engg",
-      "DBT"
     ],
     "firstSeen": "2026-10-12",
     "lastVerified": "2026-10-12",
