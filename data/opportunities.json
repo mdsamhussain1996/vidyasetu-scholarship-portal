@@ -9894,69 +9894,6 @@
     "confidence": 0.9
   },
   {
-    "id": "iitkgp-senior-research-fellow-water-resources",
-    "title": "Senior Research Fellow (SRF) - Climate Resilient Hydrological Modeling",
-    "section": "india",
-    "country": "India",
-    "state": "West Bengal",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Civil Engineering",
-      "Agricultural Engineering",
-      "Earth Sciences",
-      "Remote Sensing"
-    ],
-    "targetGroup": [
-      "2+ Years Research Experience"
-    ],
-    "fundingAmount": "₹42,000/month + 16% HRA",
-    "amountValINR": 48720,
-    "provider": {
-      "name": "Indian Institute of Technology Kharagpur (SRIC IITKGP)",
-      "kind": "university",
-      "slug": "iit-kharagpur",
-      "website": "https://www.iitkgp.ac.in"
-    },
-    "eligibility": "M.Tech in Water Resources / Remote Sensing / Civil Engg with 2 years post-M.Tech research experience and GATE qualification.",
-    "incomeLimitINR": null,
-    "openDate": "2026-09-28",
-    "deadline": "2026-10-22",
-    "deadlineText": "Closes 22 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/",
-    "guidelinesLink": "https://www.iitkgp.ac.in/temporary-jobs",
-    "sourceUrl": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/",
-    "evidence": "IIT Kharagpur SRIC Temp Jobs advertisement under Ministry of Jal Shakti project. SRF stipend ₹42,000 + HRA. Deadline 22 Oct 2026.",
-    "documentsRequired": [
-      "Master's Degree Certificate",
-      "Experience Certificate (2 yrs)",
-      "GATE Scorecard",
-      "Publications List"
-    ],
-    "applicationProcess": [
-      "Login to IIT Kharagpur SRIC portal.",
-      "Fill applicant profile and submit application for the specified project code.",
-      "Shortlisted candidates invited for interview."
-    ],
-    "tags": [
-      "SRF",
-      "IIT Kharagpur",
-      "Hydrology",
-      "GIS",
-      "Civil Engg"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "iisc-research-associate-neuroscience",
     "title": "Research Associate III - Synaptic Plasticity & Neural Circuit Dynamics",
     "section": "india",
@@ -11050,68 +10987,6 @@
       "Ceramics",
       "Materials",
       "DRDO"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
-    "id": "csir-ncl-project-associate-polymer-synthesis",
-    "title": "Project Associate I - Biodegradable Packaging Films from Polyhydroxyalkanoates",
-    "section": "india",
-    "country": "India",
-    "state": "Maharashtra",
-    "type": "government",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Polymer Science",
-      "Chemical Engineering",
-      "Organic Chemistry"
-    ],
-    "targetGroup": [
-      "All Candidates"
-    ],
-    "fundingAmount": "₹31,000/month + 24% HRA (₹35,000 with NET/GATE)",
-    "amountValINR": 38440,
-    "provider": {
-      "name": "CSIR - National Chemical Laboratory (CSIR-NCL Pune)",
-      "kind": "lab",
-      "slug": "csir-ncl",
-      "website": "https://www.ncl-india.org"
-    },
-    "eligibility": "M.Sc in Chemistry / Polymer Chemistry or M.Tech in Polymer Science with minimum 55% marks.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-04",
-    "deadline": "2026-10-22",
-    "deadlineText": "Closes 22 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.ncl-india.org/files/Career/ProjectStaff.aspx",
-    "guidelinesLink": "https://www.ncl-india.org/",
-    "sourceUrl": "https://www.ncl-india.org/files/Career/ProjectStaff.aspx",
-    "evidence": "CSIR-NCL Pune Project Staff Vacancy Notice: Polymer Science & Engineering Division project under CSIR Mission on Polymers. Deadline 22 Oct 2026.",
-    "documentsRequired": [
-      "NCL Application Form",
-      "CV",
-      "Degree Certificates",
-      "Proof of Age"
-    ],
-    "applicationProcess": [
-      "Download application form from NCL career page.",
-      "Email filled form along with scans of marksheets to project email id.",
-      "Interview via MS Teams."
-    ],
-    "tags": [
-      "Project Associate",
-      "CSIR NCL",
-      "Polymers",
-      "Chemistry",
-      "CSIR Lab"
     ],
     "firstSeen": "2026-10-12",
     "lastVerified": "2026-10-12",
