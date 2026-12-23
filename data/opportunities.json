@@ -10203,68 +10203,6 @@
     "confidence": 0.9
   },
   {
-    "id": "iiti-project-associate-space-payloads",
-    "title": "Project Associate I - CubeSat Optical Payloads & Space Instrumentation",
-    "section": "india",
-    "country": "India",
-    "state": "Madhya Pradesh",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Bachelor",
-      "Master"
-    ],
-    "streams": [
-      "Astronomy",
-      "Mechanical Engineering",
-      "Optical Engineering",
-      "Physics"
-    ],
-    "targetGroup": [
-      "All Candidates"
-    ],
-    "fundingAmount": "₹31,000/month + 16% HRA (₹35,000 with GATE)",
-    "amountValINR": 35960,
-    "provider": {
-      "name": "Indian Institute of Technology Indore",
-      "kind": "university",
-      "slug": "iit-indore",
-      "website": "https://www.iiti.ac.in"
-    },
-    "eligibility": "B.Tech/M.Tech in Mechanical / Aerospace / Optics or M.Sc in Physics with interest in optomechanical design.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-01",
-    "deadline": "2026-10-23",
-    "deadlineText": "Closes 23 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.iiti.ac.in/page/recruitment",
-    "guidelinesLink": "https://www.iiti.ac.in/",
-    "sourceUrl": "https://www.iiti.ac.in/page/recruitment",
-    "evidence": "IIT Indore Department of Astronomy, Astrophysics and Space Engineering (DAASE) Project Associate position under ISRO RESPOND. Deadline 23 Oct 2026.",
-    "documentsRequired": [
-      "CV",
-      "Undergraduate & Postgraduate Degree Certificates",
-      "Experience Certificate (if any)"
-    ],
-    "applicationProcess": [
-      "Submit application by email to DAASE project PI.",
-      "Interview conducted through Google Meet."
-    ],
-    "tags": [
-      "Project Associate",
-      "IIT Indore",
-      "Space Technology",
-      "ISRO",
-      "Optics"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "iitmandi-project-jrf-landslide-forecasting",
     "title": "Project JRF - IoT Edge Sensor Networks for Real-Time Landslide Early Warning",
     "section": "india",
@@ -10752,67 +10690,6 @@
     "confidence": 0.9
   },
   {
-    "id": "nitt-junior-research-fellow-smart-grids",
-    "title": "Junior Research Fellow (JRF) - Cyber-Physical Security for Microgrids",
-    "section": "india",
-    "country": "India",
-    "state": "Tamil Nadu",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Electrical Engineering",
-      "Power Systems",
-      "Computer Science"
-    ],
-    "targetGroup": [
-      "GATE Qualified"
-    ],
-    "fundingAmount": "₹37,000/month + 16% HRA",
-    "amountValINR": 42920,
-    "provider": {
-      "name": "National Institute of Technology Tiruchirappalli (NIT Trichy)",
-      "kind": "university",
-      "slug": "nit-trichy",
-      "website": "https://www.nitt.edu"
-    },
-    "eligibility": "M.E / M.Tech in Power Systems / Power Electronics / Embedded Systems with valid GATE score.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-01",
-    "deadline": "2026-10-23",
-    "deadlineText": "Closes 23 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.nitt.edu/home/other/jobs/",
-    "guidelinesLink": "https://www.nitt.edu/",
-    "sourceUrl": "https://www.nitt.edu/home/other/jobs/",
-    "evidence": "NIT Trichy EEE Dept advertisement for Project JRF under CPRI / Ministry of Power Grant. Stipend ₹37,000 + HRA. Last date 23 Oct 2026.",
-    "documentsRequired": [
-      "Application Form",
-      "CV",
-      "GATE Scorecard",
-      "B.Tech/M.Tech Marksheets"
-    ],
-    "applicationProcess": [
-      "Send hard copy of application form along with credentials to PI at NIT Trichy by post/courier or email.",
-      "Walk-in or online interview on specified date."
-    ],
-    "tags": [
-      "JRF",
-      "NIT Trichy",
-      "Smart Grids",
-      "Power Systems",
-      "Electrical Engg"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "nitk-project-associate-marine-geotechnics",
     "title": "Project Associate I - Offshore Wind Turbine Foundation Analysis",
     "section": "india",
@@ -11049,67 +10926,6 @@
       "Genetics",
       "Epigenetics",
       "Stem Cells"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
-    "id": "csir-igib-project-associate-genomics",
-    "title": "Project Associate I - Nanopore Sequencing & Antimicrobial Resistance Profiling",
-    "section": "india",
-    "country": "India",
-    "state": "Delhi",
-    "type": "government",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Bioinformatics",
-      "Genomics",
-      "Biotechnology",
-      "Microbiology"
-    ],
-    "targetGroup": [
-      "All Candidates"
-    ],
-    "fundingAmount": "₹31,000/month + 27% HRA (₹35,000 with NET/GATE)",
-    "amountValINR": 44450,
-    "provider": {
-      "name": "CSIR - Institute of Genomics and Integrative Biology (CSIR-IGIB)",
-      "kind": "lab",
-      "slug": "csir-igib",
-      "website": "https://www.igib.res.in"
-    },
-    "eligibility": "M.Sc / M.Tech in Bioinformatics / Genomics / Biotech with experience in Linux bash and next-generation sequencing data analysis.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-05",
-    "deadline": "2026-10-23",
-    "deadlineText": "Closes 23 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.igib.res.in/career/project-staff",
-    "guidelinesLink": "https://www.igib.res.in/",
-    "sourceUrl": "https://www.igib.res.in/career/project-staff",
-    "evidence": "CSIR-IGIB Project Staff Vacancy Notice: Genomics of Antimicrobial Resistance project under ICMR/CSIR AMR Mission. Deadline 23 Oct 2026.",
-    "documentsRequired": [
-      "CV with GitHub / Publication Links",
-      "M.Sc/M.Tech Marksheet",
-      "ID Proof"
-    ],
-    "applicationProcess": [
-      "Register and fill online application on IGIB portal.",
-      "Technical screening followed by interview."
-    ],
-    "tags": [
-      "Project Associate",
-      "CSIR IGIB",
-      "Genomics",
-      "Bioinformatics",
-      "AMR"
     ],
     "firstSeen": "2026-10-12",
     "lastVerified": "2026-10-12",
