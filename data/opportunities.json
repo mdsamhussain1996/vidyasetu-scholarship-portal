@@ -10018,68 +10018,6 @@
     "confidence": 0.9
   },
   {
-    "id": "iitk-project-jrf-autonomous-drones",
-    "title": "Project JRF - Vision-Based Navigation & Swarm Control for UAVs",
-    "section": "india",
-    "country": "India",
-    "state": "Uttar Pradesh",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Aerospace Engineering",
-      "Robotics",
-      "Electrical Engineering",
-      "Computer Science"
-    ],
-    "targetGroup": [
-      "GATE Qualified"
-    ],
-    "fundingAmount": "₹37,000/month + 18% HRA",
-    "amountValINR": 43660,
-    "provider": {
-      "name": "Indian Institute of Technology Kanpur (DORD IITK)",
-      "kind": "university",
-      "slug": "iit-kanpur",
-      "website": "https://www.iitk.ac.in"
-    },
-    "eligibility": "M.Tech/ME in Aerospace / Robotics / Controls / CSE with GATE score and hands-on ROS2 / PX4 flight control experience.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-02",
-    "deadline": "2026-10-24",
-    "deadlineText": "Closes 24 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.iitk.ac.in/dord/project-vacancies",
-    "guidelinesLink": "https://www.iitk.ac.in/dord/",
-    "sourceUrl": "https://www.iitk.ac.in/dord/project-vacancies",
-    "evidence": "IIT Kanpur DORD Project Vacancy notice in Department of Aerospace Engineering under DRDO/AR&DB project. Stipend ₹37,000 + HRA. Last date 24 Oct 2026.",
-    "documentsRequired": [
-      "CV with UAV/Robotics Projects",
-      "Degree Certificates",
-      "GATE Scorecard"
-    ],
-    "applicationProcess": [
-      "Email detailed CV and scanned transcripts to PI email mentioned in official advertisement.",
-      "Subject line: 'Application for Project JRF - UAV Swarm'.",
-      "Shortlisted candidates called for technical interview."
-    ],
-    "tags": [
-      "JRF",
-      "IIT Kanpur",
-      "Drones",
-      "Robotics",
-      "Aerospace"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "iith-research-associate-semiconductor-fabrication",
     "title": "Research Associate I - GaN Wide-Bandgap Power Electronic Devices",
     "section": "india",
@@ -10750,67 +10688,6 @@
     "confidence": 0.9
   },
   {
-    "id": "nitw-junior-research-fellow-biomedical-imaging",
-    "title": "Junior Research Fellow (JRF) - Ultrasound Elastography for Liver Fibrosis",
-    "section": "india",
-    "country": "India",
-    "state": "Telangana",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Biomedical Engineering",
-      "Electronics Engineering",
-      "Signal Processing"
-    ],
-    "targetGroup": [
-      "GATE Qualified"
-    ],
-    "fundingAmount": "₹37,000/month + 16% HRA",
-    "amountValINR": 42920,
-    "provider": {
-      "name": "National Institute of Technology Warangal (NIT Warangal)",
-      "kind": "university",
-      "slug": "nit-warangal",
-      "website": "https://www.nitw.ac.in"
-    },
-    "eligibility": "M.Tech in Biomedical Engg / ECE / Signal Processing with valid GATE score and MATLAB/Python image processing experience.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-02",
-    "deadline": "2026-10-24",
-    "deadlineText": "Closes 24 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.nitw.ac.in/careers/",
-    "guidelinesLink": "https://www.nitw.ac.in/",
-    "sourceUrl": "https://www.nitw.ac.in/careers/",
-    "evidence": "NIT Warangal ECE Department Project JRF recruitment under ICMR medical technology project. Stipend ₹37,000 + HRA. Last date 24 Oct 2026.",
-    "documentsRequired": [
-      "Filled Application Form",
-      "CV",
-      "GATE Scorecard",
-      "Certificates"
-    ],
-    "applicationProcess": [
-      "Send soft copy of application to PI email address.",
-      "Shortlisted candidates will be notified for interview."
-    ],
-    "tags": [
-      "JRF",
-      "NIT Warangal",
-      "Biomedical",
-      "Signal Processing",
-      "ICMR"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "nitrkl-project-jrf-ceramic-composites",
     "title": "Project JRF - Ultra-High Temperature Ceramics (UHTCs) for Hypersonic Thermal Protection",
     "section": "india",
@@ -10926,67 +10803,6 @@
       "Genetics",
       "Epigenetics",
       "Stem Cells"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
-    "id": "csir-iict-project-associate-process-chemistry",
-    "title": "Project Associate II - Continuous Flow Synthesis of Active Pharmaceutical Ingredients",
-    "section": "india",
-    "country": "India",
-    "state": "Telangana",
-    "type": "government",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Organic Chemistry",
-      "Pharmaceutical Chemistry",
-      "Chemical Engineering"
-    ],
-    "targetGroup": [
-      "2+ Years Experience"
-    ],
-    "fundingAmount": "₹35,000/month + 27% HRA",
-    "amountValINR": 44450,
-    "provider": {
-      "name": "CSIR - Indian Institute of Chemical Technology (CSIR-IICT Hyderabad)",
-      "kind": "lab",
-      "slug": "csir-iict",
-      "website": "https://www.iict.res.in"
-    },
-    "eligibility": "M.Sc in Organic Chemistry or M.Pharm with 2 years of synthetic organic chemistry or flow reactor research experience.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-02",
-    "deadline": "2026-10-24",
-    "deadlineText": "Closes 24 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.iict.res.in/careers.html",
-    "guidelinesLink": "https://www.iict.res.in/",
-    "sourceUrl": "https://www.iict.res.in/careers.html",
-    "evidence": "CSIR-IICT Notification No. 18/2026 for Project Associate II under Pharma Flow Chemistry Mission. Last date 24 Oct 2026.",
-    "documentsRequired": [
-      "IICT Application Form",
-      "CV",
-      "Experience Certificates",
-      "Degree Certificates"
-    ],
-    "applicationProcess": [
-      "Download form from IICT website and submit by email.",
-      "Walk-in or online interview on scheduled date."
-    ],
-    "tags": [
-      "Project Associate",
-      "CSIR IICT",
-      "Organic Chemistry",
-      "Pharma",
-      "Flow Chemistry"
     ],
     "firstSeen": "2026-10-12",
     "lastVerified": "2026-10-12",
