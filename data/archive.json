@@ -685,5 +685,316 @@
     "lastVerified": "2026-10-12",
     "verifiedBy": "auto",
     "confidence": 0.9
+  },
+  {
+    "id": "iitd-project-associate-ai-healthcare",
+    "title": "Project Associate I - Federated Deep Learning for Diagnostic Radiology",
+    "section": "india",
+    "country": "India",
+    "state": "Delhi",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Bachelor",
+      "Master"
+    ],
+    "streams": [
+      "Computer Science",
+      "Artificial Intelligence",
+      "Data Science",
+      "Biomedical Engg"
+    ],
+    "targetGroup": [
+      "All Candidates"
+    ],
+    "fundingAmount": "₹31,000/month + 27% HRA (₹35,000 with GATE/NET)",
+    "amountValINR": 44450,
+    "provider": {
+      "name": "Indian Institute of Technology Delhi (IRD IITD)",
+      "kind": "university",
+      "slug": "iit-delhi",
+      "website": "https://home.iitd.ac.in"
+    },
+    "eligibility": "B.Tech/B.E or M.Tech in CSE/IT/ECE/AI with minimum 70% marks and strong proficiency in PyTorch/TensorFlow.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-05",
+    "deadline": "2026-10-25",
+    "deadlineText": "Closes 25 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://ird.iitd.ac.in/vacancies",
+    "guidelinesLink": "https://ird.iitd.ac.in/sites/default/files/vacancies/",
+    "sourceUrl": "https://ird.iitd.ac.in/vacancies",
+    "evidence": "IIT Delhi IRD Advertisement: Project Associate under ICMR/DST AI in Radiology initiative, Dept of CSE. Application deadline 25 Oct 2026.",
+    "documentsRequired": [
+      "Detailed CV with GitHub link",
+      "Academic Degree Certificates",
+      "GATE/NET Certificate (if applicable)"
+    ],
+    "applicationProcess": [
+      "Download IRD application form from vacancies page.",
+      "Email filled form along with CV to PI email address specified in notice.",
+      "Online or offline interview for shortlisted candidates."
+    ],
+    "tags": [
+      "Project Associate",
+      "IIT Delhi",
+      "AI",
+      "Healthcare",
+      "Deep Learning"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "iiser-pune-project-assistant-structural-biology",
+    "title": "Project Associate I - Cryo-EM Analysis of Membrane Protein Complexes",
+    "section": "india",
+    "country": "India",
+    "state": "Maharashtra",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Biotechnology",
+      "Biochemistry",
+      "Biophysics",
+      "Life Sciences"
+    ],
+    "targetGroup": [
+      "CSIR/UGC NET or GATE Preferred"
+    ],
+    "fundingAmount": "₹31,000/month + 27% HRA (₹35,000 with NET/GATE)",
+    "amountValINR": 44450,
+    "provider": {
+      "name": "Indian Institute of Science Education and Research Pune (IISER Pune)",
+      "kind": "university",
+      "slug": "iiser-pune",
+      "website": "https://www.iiserpune.ac.in"
+    },
+    "eligibility": "M.Sc / M.Tech in Life Sciences / Biochemistry / Biophysics with minimum 60% marks and hands-on recombinant protein purification experience.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-05",
+    "deadline": "2026-10-25",
+    "deadlineText": "Closes 25 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.iiserpune.ac.in/opportunities/staff-positions",
+    "guidelinesLink": "https://www.iiserpune.ac.in/",
+    "sourceUrl": "https://www.iiserpune.ac.in/opportunities/staff-positions",
+    "evidence": "IISER Pune Advertisement No. 42/2026 for Project Associate I under DBT/Wellcome Trust India Alliance Project. Last date 25 Oct 2026.",
+    "documentsRequired": [
+      "Prescribed Application Form",
+      "CV",
+      "Degree Certificates",
+      "Proof of NET/GATE (if any)"
+    ],
+    "applicationProcess": [
+      "Download application format from IISER Pune opportunities page.",
+      "Email filled form in PDF format to bio_app@iiserpune.ac.in with advt number.",
+      "Shortlisted candidates invited for interview."
+    ],
+    "tags": [
+      "Project Associate",
+      "IISER Pune",
+      "Structural Biology",
+      "Cryo-EM",
+      "Biochemistry"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "csir-ccmb-project-jrf-epigenetics",
+    "title": "Project JRF - Chromatin Remodeling & Epigenetic Regulation in Stem Cells",
+    "section": "india",
+    "country": "India",
+    "state": "Telangana",
+    "type": "government",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Life Sciences",
+      "Biotechnology",
+      "Genetics",
+      "Biochemistry"
+    ],
+    "targetGroup": [
+      "CSIR/UGC/DBT/ICMR NET Qualified"
+    ],
+    "fundingAmount": "₹37,000/month + 27% HRA",
+    "amountValINR": 46990,
+    "provider": {
+      "name": "CSIR - Centre for Cellular and Molecular Biology (CSIR-CCMB)",
+      "kind": "lab",
+      "slug": "csir-ccmb",
+      "website": "https://www.ccmb.res.in"
+    },
+    "eligibility": "M.Sc in Life Sciences / Genetics / Biotech with valid national fellowship (CSIR/UGC NET-JRF, DBT-BET or ICMR-JRF).",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-01",
+    "deadline": "2026-10-25",
+    "deadlineText": "Closes 25 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.ccmb.res.in/Careers/Project-Staff",
+    "guidelinesLink": "https://www.ccmb.res.in/",
+    "sourceUrl": "https://www.ccmb.res.in/Careers/Project-Staff",
+    "evidence": "CSIR-CCMB Hyderabad Project Positions notification: Epigenetics Laboratory under ANRF/DBT Project. Fellowship ₹37,000 + HRA. Last date 25 Oct 2026.",
+    "documentsRequired": [
+      "CV",
+      "National Fellowship Award Letter",
+      "Academic Transcripts"
+    ],
+    "applicationProcess": [
+      "Apply online through CCMB Careers portal.",
+      "Upload CV and fellowship award certificate.",
+      "Selection via in-person or online interview."
+    ],
+    "tags": [
+      "JRF",
+      "CSIR CCMB",
+      "Genetics",
+      "Epigenetics",
+      "Stem Cells"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "csir-neeri-project-associate-air-pollution",
+    "title": "Project Associate I - Source Apportionment of PM2.5 in Indo-Gangetic Plains",
+    "section": "india",
+    "country": "India",
+    "state": "Maharashtra",
+    "type": "government",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Environmental Science",
+      "Chemical Engineering",
+      "Atmospheric Science"
+    ],
+    "targetGroup": [
+      "All Candidates"
+    ],
+    "fundingAmount": "₹31,000/month + 18% HRA (₹35,000 with NET/GATE)",
+    "amountValINR": 36580,
+    "provider": {
+      "name": "CSIR - National Environmental Engineering Research Institute (CSIR-NEERI)",
+      "kind": "lab",
+      "slug": "csir-neeri",
+      "website": "https://www.neeri.res.in"
+    },
+    "eligibility": "M.Sc in Environmental Science / Chemistry or M.Tech in Environmental Engineering with minimum 55% marks.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-04",
+    "deadline": "2026-10-25",
+    "deadlineText": "Closes 25 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.neeri.res.in/recruitments/project-staff",
+    "guidelinesLink": "https://www.neeri.res.in/",
+    "sourceUrl": "https://www.neeri.res.in/recruitments/project-staff",
+    "evidence": "CSIR-NEERI Nagpur Project Staff Notice: Air Pollution Control Division project under National Clean Air Programme (NCAP). Deadline 25 Oct 2026.",
+    "documentsRequired": [
+      "NEERI Application Form",
+      "CV",
+      "Degree Certificates"
+    ],
+    "applicationProcess": [
+      "Submit application online through NEERI recruitment link.",
+      "Online interview for shortlisted candidates."
+    ],
+    "tags": [
+      "Project Associate",
+      "CSIR NEERI",
+      "Air Pollution",
+      "Environmental Science",
+      "NCAP"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "icmr-niv-project-technical-support-arboviruses",
+    "title": "Project Research Scientist I - Molecular Surveillance of Dengue & Chikungunya",
+    "section": "india",
+    "country": "India",
+    "state": "Maharashtra",
+    "type": "government",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master",
+      "PhD"
+    ],
+    "streams": [
+      "Virology",
+      "Microbiology",
+      "Biotechnology",
+      "Epidemiology"
+    ],
+    "targetGroup": [
+      "All Candidates"
+    ],
+    "fundingAmount": "₹56,000/month + 27% HRA",
+    "amountValINR": 71120,
+    "provider": {
+      "name": "ICMR - National Institute of Virology (ICMR-NIV Pune)",
+      "kind": "lab",
+      "slug": "icmr-niv",
+      "website": "https://www.niv.co.in"
+    },
+    "eligibility": "First class Post Graduate Degree in Virology / Microbiology / Biotech with 3 years experience or PhD in relevant field.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-02",
+    "deadline": "2026-10-25",
+    "deadlineText": "Closes 25 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.niv.co.in/career/",
+    "guidelinesLink": "https://main.icmr.nic.in/career-opportunity",
+    "sourceUrl": "https://www.niv.co.in/career/",
+    "evidence": "ICMR-NIV Pune Recruitment Notification for contractual project positions under Vector-Borne Diseases Mission. Last date 25 Oct 2026.",
+    "documentsRequired": [
+      "Filled Application Format",
+      "Transcripts & Certificates",
+      "CV",
+      "Experience Letters"
+    ],
+    "applicationProcess": [
+      "Send application in prescribed format by email to NIV recruitment cell.",
+      "Written test / online interview on date intimated to shortlisted candidates."
+    ],
+    "tags": [
+      "Project Research Scientist",
+      "ICMR NIV",
+      "Virology",
+      "Infectious Diseases",
+      "Public Health"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
   }
 ]
