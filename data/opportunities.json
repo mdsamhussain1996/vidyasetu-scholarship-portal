@@ -9894,67 +9894,6 @@
     "confidence": 0.9
   },
   {
-    "id": "iitr-junior-research-fellow-seismic-engineering",
-    "title": "Junior Research Fellow (JRF) - Earthquake Resilient Metamaterials & Structures",
-    "section": "india",
-    "country": "India",
-    "state": "Uttarakhand",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Civil Engineering",
-      "Earthquake Engineering",
-      "Structural Engineering",
-      "Mechanical Engineering"
-    ],
-    "targetGroup": [
-      "GATE Qualified"
-    ],
-    "fundingAmount": "₹37,000/month + 9% HRA",
-    "amountValINR": 40330,
-    "provider": {
-      "name": "Indian Institute of Technology Roorkee (SRIC IITR)",
-      "kind": "university",
-      "slug": "iit-roorkee",
-      "website": "https://iitr.ac.in"
-    },
-    "eligibility": "M.Tech / ME in Structural Engineering / Earthquake Engineering with valid GATE score.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-04",
-    "deadline": "2026-10-26",
-    "deadlineText": "Closes 26 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://iitr.ac.in/Careers/Project%20Jobs.html",
-    "guidelinesLink": "https://sric.iitr.ac.in/",
-    "sourceUrl": "https://iitr.ac.in/Careers/Project%20Jobs.html",
-    "evidence": "IIT Roorkee SRIC Advertisement for JRF under DST/ANRF Project in Dept of Earthquake Engineering. Fellowship ₹37,000 + HRA. Last date 26 Oct 2026.",
-    "documentsRequired": [
-      "M.Tech Marksheet & Degree",
-      "GATE Scorecard",
-      "CV with Summary of Thesis Work"
-    ],
-    "applicationProcess": [
-      "Send CV and self-attested documents by email or post to the Principal Investigator at IIT Roorkee.",
-      "Shortlisted applicants will appear for interview on campus."
-    ],
-    "tags": [
-      "JRF",
-      "IIT Roorkee",
-      "Earthquake Engg",
-      "Civil Engg",
-      "DST"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "iith-research-associate-semiconductor-fabrication",
     "title": "Research Associate I - GaN Wide-Bandgap Power Electronic Devices",
     "section": "india",
@@ -10192,67 +10131,6 @@
       "IIT Ropar",
       "Electric Vehicles",
       "Power Electronics"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
-    "id": "iitbhu-project-jrf-nanomaterials-water-treatment",
-    "title": "Project JRF - 2D MXene Nanocomposites for Heavy Metal Removal",
-    "section": "india",
-    "country": "India",
-    "state": "Uttar Pradesh",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Chemical Engineering",
-      "Environmental Engineering",
-      "Chemistry",
-      "Materials Science"
-    ],
-    "targetGroup": [
-      "GATE / NET Qualified"
-    ],
-    "fundingAmount": "₹37,000/month + 18% HRA",
-    "amountValINR": 43660,
-    "provider": {
-      "name": "Indian Institute of Technology (BHU) Varanasi",
-      "kind": "university",
-      "slug": "iit-bhu",
-      "website": "https://www.iitbhu.ac.in"
-    },
-    "eligibility": "M.Tech in Chemical / Environmental Engg or M.Sc in Chemistry with valid GATE/NET score.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-04",
-    "deadline": "2026-10-26",
-    "deadlineText": "Closes 26 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.iitbhu.ac.in/deans/doaa/rnd/positions",
-    "guidelinesLink": "https://www.iitbhu.ac.in/",
-    "sourceUrl": "https://www.iitbhu.ac.in/deans/doaa/rnd/positions",
-    "evidence": "IIT (BHU) R&D Recruitment Notice: Project JRF in Department of Chemical Engineering under DST Project. Stipend ₹37,000 + HRA. Deadline 26 Oct 2026.",
-    "documentsRequired": [
-      "CV",
-      "GATE/NET Certificate",
-      "Transcripts"
-    ],
-    "applicationProcess": [
-      "Email application form to PI email address.",
-      "Interview at IIT (BHU) campus or online."
-    ],
-    "tags": [
-      "JRF",
-      "IIT BHU",
-      "Water Treatment",
-      "Nanotechnology",
-      "Chemical Engg"
     ],
     "firstSeen": "2026-10-12",
     "lastVerified": "2026-10-12",
@@ -10502,66 +10380,6 @@
     "confidence": 0.9
   },
   {
-    "id": "nitk-project-associate-marine-geotechnics",
-    "title": "Project Associate I - Offshore Wind Turbine Foundation Analysis",
-    "section": "india",
-    "country": "India",
-    "state": "Karnataka",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Civil Engineering",
-      "Geotechnical Engineering",
-      "Ocean Engineering"
-    ],
-    "targetGroup": [
-      "All Candidates"
-    ],
-    "fundingAmount": "₹31,000/month + 16% HRA (₹35,000 with GATE)",
-    "amountValINR": 35960,
-    "provider": {
-      "name": "National Institute of Technology Karnataka Surathkal (NITK)",
-      "kind": "university",
-      "slug": "nit-surathkal",
-      "website": "https://www.nitk.ac.in"
-    },
-    "eligibility": "M.Tech in Geotechnical / Offshore / Structural Engineering with knowledge of PLAXIS or ABAQUS simulation.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-03",
-    "deadline": "2026-10-26",
-    "deadlineText": "Closes 26 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.nitk.ac.in/project-staff-recruitment",
-    "guidelinesLink": "https://www.nitk.ac.in/",
-    "sourceUrl": "https://www.nitk.ac.in/project-staff-recruitment",
-    "evidence": "NITK Surathkal Department of Applied Mechanics and Hydraulics recruitment for Project Associate under Ministry of Earth Sciences. Last date 26 Oct 2026.",
-    "documentsRequired": [
-      "CV",
-      "M.Tech Degree Certificates",
-      "GATE Scorecard (if any)"
-    ],
-    "applicationProcess": [
-      "Email application with subject 'PA-I Application - Wind Foundation' to PI.",
-      "Interview at NITK campus or online."
-    ],
-    "tags": [
-      "Project Associate",
-      "NIT Surathkal",
-      "Geotechnics",
-      "Offshore Wind",
-      "Civil Engg"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "nitrkl-project-jrf-ceramic-composites",
     "title": "Project JRF - Ultra-High Temperature Ceramics (UHTCs) for Hypersonic Thermal Protection",
     "section": "india",
@@ -10738,66 +10556,6 @@
       "Vaccines",
       "Virology",
       "Immunology"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
-    "id": "dbt-nii-junior-research-fellow-immunology",
-    "title": "Junior Research Fellow (JRF) - T-Cell Receptor Engineering in Cancer Immunotherapy",
-    "section": "india",
-    "country": "India",
-    "state": "Delhi",
-    "type": "government",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Immunology",
-      "Biotechnology",
-      "Life Sciences"
-    ],
-    "targetGroup": [
-      "CSIR/UGC/DBT/ICMR NET Qualified"
-    ],
-    "fundingAmount": "₹37,000/month + 27% HRA",
-    "amountValINR": 46990,
-    "provider": {
-      "name": "National Institute of Immunology (DBT-NII New Delhi)",
-      "kind": "lab",
-      "slug": "dbt-nii",
-      "website": "https://www.nii.res.in"
-    },
-    "eligibility": "M.Sc in Life Sciences / Biotech / Immunology with national level eligibility test qualification (NET-JRF / GATE / DBT-BET).",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-04",
-    "deadline": "2026-10-26",
-    "deadlineText": "Closes 26 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://www.nii.res.in/career/project-appointments",
-    "guidelinesLink": "https://www.nii.res.in/",
-    "sourceUrl": "https://www.nii.res.in/career/project-appointments",
-    "evidence": "NII New Delhi Project Appointment Advertisement under DBT CAR-T Cancer Research Consortium. Stipend ₹37,000 + HRA. Last date 26 Oct 2026.",
-    "documentsRequired": [
-      "CV with Lab Skills",
-      "NET/GATE Certificate",
-      "Degree Certificates"
-    ],
-    "applicationProcess": [
-      "Email application form and CV to project PI.",
-      "Interview at NII New Delhi campus."
-    ],
-    "tags": [
-      "JRF",
-      "DBT NII",
-      "Immunology",
-      "Cancer Research",
-      "Life Sciences"
     ],
     "firstSeen": "2026-10-12",
     "lastVerified": "2026-10-12",
