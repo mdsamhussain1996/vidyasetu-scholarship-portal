@@ -1238,5 +1238,186 @@
     "lastVerified": "2026-10-12",
     "verifiedBy": "auto",
     "confidence": 0.9
+  },
+  {
+    "id": "iitrpr-senior-project-associate-ev-powertrains",
+    "title": "Senior Project Associate - High-Power Inverter Topologies for Heavy EVs",
+    "section": "india",
+    "country": "India",
+    "state": "Punjab",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master",
+      "PhD"
+    ],
+    "streams": [
+      "Electrical Engineering",
+      "Power Electronics",
+      "Control Systems"
+    ],
+    "targetGroup": [
+      "4+ Years Experience or PhD"
+    ],
+    "fundingAmount": "₹42,000/month + 9% HRA",
+    "amountValINR": 45780,
+    "provider": {
+      "name": "Indian Institute of Technology Ropar",
+      "kind": "university",
+      "slug": "iit-ropar",
+      "website": "https://www.iitrpr.ac.in"
+    },
+    "eligibility": "M.Tech in Power Electronics with 4 years industrial/research experience, or PhD in Power Electronics / Electric Drives.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-02",
+    "deadline": "2026-10-27",
+    "deadlineText": "Closes 27 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.iitrpr.ac.in/project-positions",
+    "guidelinesLink": "https://www.iitrpr.ac.in/",
+    "sourceUrl": "https://www.iitrpr.ac.in/project-positions",
+    "evidence": "IIT Ropar Project Positions page: Senior Project Associate under Heavy Industries EV Tech Grant. Stipend ₹42,000 + HRA. Last date 27 Oct 2026.",
+    "documentsRequired": [
+      "Detailed Resume",
+      "Experience Verification Letters",
+      "Degree Certificates"
+    ],
+    "applicationProcess": [
+      "Submit online application form through IIT Ropar portal.",
+      "Interview in hybrid mode."
+    ],
+    "tags": [
+      "Senior Project Associate",
+      "IIT Ropar",
+      "Electric Vehicles",
+      "Power Electronics"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "iiser-bhopal-project-associate-computational-chemistry",
+    "title": "Project Associate II - Machine Learning Potentials for Molecular Dynamics",
+    "section": "india",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Chemistry",
+      "Physics",
+      "Computer Science",
+      "Materials Science"
+    ],
+    "targetGroup": [
+      "2+ Years Research Experience"
+    ],
+    "fundingAmount": "₹35,000/month + 16% HRA (₹38,000 with GATE/NET)",
+    "amountValINR": 40600,
+    "provider": {
+      "name": "Indian Institute of Science Education and Research Bhopal (IISER Bhopal)",
+      "kind": "university",
+      "slug": "iiser-bhopal",
+      "website": "https://www.iiserb.ac.in"
+    },
+    "eligibility": "M.Sc in Chemistry/Physics or M.Tech in CSE with 2 years of computational research experience and Python/DFT skills.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-03",
+    "deadline": "2026-10-27",
+    "deadlineText": "Closes 27 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.iiserb.ac.in/staffvacancies",
+    "guidelinesLink": "https://www.iiserb.ac.in/",
+    "sourceUrl": "https://www.iiserb.ac.in/staffvacancies",
+    "evidence": "IISER Bhopal Department of Chemistry research project recruitment under ANRF Grant. Project Associate II stipend ₹35,000 + HRA. Last date 27 Oct 2026.",
+    "documentsRequired": [
+      "CV",
+      "Research Experience Certificate",
+      "M.Sc Transcripts"
+    ],
+    "applicationProcess": [
+      "Submit online application via IISER Bhopal job portal.",
+      "Interview via video conference."
+    ],
+    "tags": [
+      "Project Associate",
+      "IISER Bhopal",
+      "Computational Chemistry",
+      "Machine Learning"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "csir-cdri-project-jrf-drug-discovery",
+    "title": "Project JRF - Molecular Modeling & Screening of Anti-Tubercular Small Molecules",
+    "section": "india",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "type": "government",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Medicinal Chemistry",
+      "Pharmacy",
+      "Bioinformatics",
+      "Life Sciences"
+    ],
+    "targetGroup": [
+      "GATE / GPAT / NET Qualified"
+    ],
+    "fundingAmount": "₹37,000/month + 18% HRA",
+    "amountValINR": 43660,
+    "provider": {
+      "name": "CSIR - Central Drug Research Institute (CSIR-CDRI Lucknow)",
+      "kind": "lab",
+      "slug": "csir-cdri",
+      "website": "https://www.cdri.res.in"
+    },
+    "eligibility": "M.Pharm / M.S (Pharm) / M.Sc in Medicinal Chemistry or Bioinformatics with valid GPAT/GATE/NET score.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-03",
+    "deadline": "2026-10-27",
+    "deadlineText": "Closes 27 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.cdri.res.in/career.php",
+    "guidelinesLink": "https://www.cdri.res.in/",
+    "sourceUrl": "https://www.cdri.res.in/career.php",
+    "evidence": "CSIR-CDRI Lucknow Advertisement for Project JRF under ICMR Tuberculosis Drug Discovery initiative. Stipend ₹37,000 + HRA. Last date 27 Oct 2026.",
+    "documentsRequired": [
+      "CV",
+      "GPAT/GATE Certificate",
+      "Degree Certificates"
+    ],
+    "applicationProcess": [
+      "Apply online via CDRI recruitment portal.",
+      "Interview at CDRI Lucknow campus."
+    ],
+    "tags": [
+      "JRF",
+      "CSIR CDRI",
+      "Drug Discovery",
+      "Pharmacy",
+      "Tuberculosis"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
   }
 ]
