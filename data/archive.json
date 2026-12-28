@@ -1419,5 +1419,252 @@
     "lastVerified": "2026-10-12",
     "verifiedBy": "auto",
     "confidence": 0.9
+  },
+  {
+    "id": "iisc-research-associate-neuroscience",
+    "title": "Research Associate III - Synaptic Plasticity & Neural Circuit Dynamics",
+    "section": "india",
+    "country": "India",
+    "state": "Karnataka",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "PhD"
+    ],
+    "streams": [
+      "Neuroscience",
+      "Biophysics",
+      "Life Sciences",
+      "Biotechnology"
+    ],
+    "targetGroup": [
+      "PhD Holders with 2+ Years Postdoc Experience"
+    ],
+    "fundingAmount": "₹54,000/month + 27% HRA",
+    "amountValINR": 68580,
+    "provider": {
+      "name": "Indian Institute of Science Bangalore (Centre for Brain Research / CNS)",
+      "kind": "university",
+      "slug": "iisc-bangalore",
+      "website": "https://iisc.ac.in"
+    },
+    "eligibility": "PhD in Life Sciences / Neuroscience / Biophysics with at least 2 years postdoctoral research experience and first-author publications.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-01",
+    "deadline": "2026-10-28",
+    "deadlineText": "Closes 28 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://iisc.ac.in/positions-open/",
+    "guidelinesLink": "https://cbr.iisc.ac.in/careers/",
+    "sourceUrl": "https://iisc.ac.in/positions-open/",
+    "evidence": "IISc Bangalore Centre for Neuroscience RA-III recruitment notice under DBT/Wellcome Trust project. Stipend ₹54,000 + HRA. Last date 28 Oct 2026.",
+    "documentsRequired": [
+      "PhD Degree Certificate",
+      "Postdoc Experience Letters",
+      "Research Statement (2 pages)",
+      "CV with 3 References"
+    ],
+    "applicationProcess": [
+      "Email complete application bundle to PI email listed on IISc positions page.",
+      "Include subject line: 'Application for RA-III - Synaptic Plasticity'.",
+      "Interviews conducted via hybrid mode."
+    ],
+    "tags": [
+      "Research Associate",
+      "IISc Bangalore",
+      "Neuroscience",
+      "DBT",
+      "Life Sciences"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "iiser-kolkata-junior-research-fellow-astrophysics",
+    "title": "Junior Research Fellow (JRF) - Solar Flare Magnetic Field Topology (CESSI)",
+    "section": "india",
+    "country": "India",
+    "state": "West Bengal",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Physics",
+      "Astronomy",
+      "Computational Physics",
+      "Space Science"
+    ],
+    "targetGroup": [
+      "CSIR/UGC NET-JRF or GATE Qualified"
+    ],
+    "fundingAmount": "₹37,000/month + 9% HRA",
+    "amountValINR": 40330,
+    "provider": {
+      "name": "Indian Institute of Science Education and Research Kolkata (IISER Kolkata / CESSI)",
+      "kind": "university",
+      "slug": "iiser-kolkata",
+      "website": "https://www.iiserkol.ac.in"
+    },
+    "eligibility": "M.Sc / MS in Physics / Astronomy with valid CSIR-UGC NET JRF or GATE score in Physics and strong numerical programming skills.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-02",
+    "deadline": "2026-10-28",
+    "deadlineText": "Closes 28 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.iiserkol.ac.in/web/en/announcements/vacancies/",
+    "guidelinesLink": "https://www.cessi.in/",
+    "sourceUrl": "https://www.iiserkol.ac.in/web/en/announcements/vacancies/",
+    "evidence": "Center of Excellence in Space Sciences India (CESSI) at IISER Kolkata JRF recruitment under ISRO Aditya-L1 science program. Deadline 28 Oct 2026.",
+    "documentsRequired": [
+      "CV with Programming Experience",
+      "NET/GATE Certificate",
+      "M.Sc Marksheets"
+    ],
+    "applicationProcess": [
+      "Email CV and cover letter to cessi_recruitment@iiserkol.ac.in.",
+      "Online interview for selected candidates."
+    ],
+    "tags": [
+      "JRF",
+      "IISER Kolkata",
+      "Astrophysics",
+      "CESSI",
+      "ISRO",
+      "Physics"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "nitrkl-project-jrf-ceramic-composites",
+    "title": "Project JRF - Ultra-High Temperature Ceramics (UHTCs) for Hypersonic Thermal Protection",
+    "section": "india",
+    "country": "India",
+    "state": "Odisha",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Ceramic Engineering",
+      "Materials Science",
+      "Metallurgical Engineering"
+    ],
+    "targetGroup": [
+      "GATE Qualified"
+    ],
+    "fundingAmount": "₹37,000/month + 16% HRA",
+    "amountValINR": 42920,
+    "provider": {
+      "name": "National Institute of Technology Rourkela (NIT Rourkela)",
+      "kind": "university",
+      "slug": "nit-rourkela",
+      "website": "https://www.nitrkl.ac.in"
+    },
+    "eligibility": "M.Tech in Ceramic / Metallurgical / Materials Engineering with valid GATE score.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-05",
+    "deadline": "2026-10-28",
+    "deadlineText": "Closes 28 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.nitrkl.ac.in/Careers/ProjectPositions.aspx",
+    "guidelinesLink": "https://www.nitrkl.ac.in/",
+    "sourceUrl": "https://www.nitrkl.ac.in/Careers/ProjectPositions.aspx",
+    "evidence": "NIT Rourkela Sponsored Research and Industrial Consultancy (SRIC) Project JRF advertisement under DRDO Project. Last date 28 Oct 2026.",
+    "documentsRequired": [
+      "CV",
+      "GATE Scorecard",
+      "Transcripts"
+    ],
+    "applicationProcess": [
+      "Apply online via NIT Rourkela project positions portal.",
+      "Interview at NIT Rourkela or online."
+    ],
+    "tags": [
+      "JRF",
+      "NIT Rourkela",
+      "Ceramics",
+      "Materials",
+      "DRDO"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "dbt-thsti-project-research-scientist-vaccines",
+    "title": "Project Research Scientist I - Structural Characterization of Viral Antigens",
+    "section": "india",
+    "country": "India",
+    "state": "Haryana",
+    "type": "government",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "PhD"
+    ],
+    "streams": [
+      "Virology",
+      "Immunology",
+      "Biotechnology",
+      "Structural Biology"
+    ],
+    "targetGroup": [
+      "PhD Holders"
+    ],
+    "fundingAmount": "₹56,000/month + 24% HRA",
+    "amountValINR": 69440,
+    "provider": {
+      "name": "Translational Health Science and Technology Institute (DBT-THSTI)",
+      "kind": "lab",
+      "slug": "dbt-thsti",
+      "website": "https://thsti.res.in"
+    },
+    "eligibility": "PhD in Life Sciences / Virology / Immunology / Structural Biology with proven track record in antibody discovery or viral crystallography.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-01",
+    "deadline": "2026-10-28",
+    "deadlineText": "Closes 28 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://thsti.res.in/en/career-list",
+    "guidelinesLink": "https://thsti.res.in/",
+    "sourceUrl": "https://thsti.res.in/en/career-list",
+    "evidence": "DBT-THSTI Faridabad Recruitment Notice No. THS/RN/34/2026 for Project Research Scientist I under National Biopharma Mission. Deadline 28 Oct 2026.",
+    "documentsRequired": [
+      "PhD Degree Certificate",
+      "CV with Full Publication List",
+      "Experience Proof"
+    ],
+    "applicationProcess": [
+      "Apply online on THSTI careers portal.",
+      "Pay nominal application fee exempt for SC/ST/Women/PwD.",
+      "Presentation and personal interview for shortlisted candidates."
+    ],
+    "tags": [
+      "Project Research Scientist",
+      "DBT THSTI",
+      "Vaccines",
+      "Virology",
+      "Immunology"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
   }
 ]
