@@ -9893,67 +9893,6 @@
     "confidence": 0.9
   },
   {
-    "id": "iitgn-project-jrf-computational-linguistics",
-    "title": "Project JRF - Multilingual NLP & Speech Recognition for Indic Languages",
-    "section": "india",
-    "country": "India",
-    "state": "Gujarat",
-    "type": "university",
-    "category": "Project Position (JRF/SRF/RA)",
-    "educationLevel": [
-      "Master"
-    ],
-    "streams": [
-      "Computer Science",
-      "Linguistics",
-      "Data Science",
-      "Information Technology"
-    ],
-    "targetGroup": [
-      "GATE / NET Qualified"
-    ],
-    "fundingAmount": "₹37,000/month + 18% HRA",
-    "amountValINR": 43660,
-    "provider": {
-      "name": "Indian Institute of Technology Gandhinagar",
-      "kind": "university",
-      "slug": "iit-gandhinagar",
-      "website": "https://iitgn.ac.in"
-    },
-    "eligibility": "M.Tech in CSE/IT or M.Sc in Cognitive Science with NET/GATE qualification and proficiency in Transformers and PyTorch.",
-    "incomeLimitINR": null,
-    "openDate": "2026-10-06",
-    "deadline": "2026-10-30",
-    "deadlineText": "Closes 30 Oct 2026",
-    "recurring": false,
-    "status": "closed",
-    "dateConfidence": "confirmed",
-    "officialLink": "https://iitgn.ac.in/careers/staff",
-    "guidelinesLink": "https://iitgn.ac.in/",
-    "sourceUrl": "https://iitgn.ac.in/careers/staff",
-    "evidence": "IIT Gandhinagar Project JRF vacancy in Bhashini / MeitY Indic language translation initiative. Fellowship ₹37,000 + HRA. Last date 30 Oct 2026.",
-    "documentsRequired": [
-      "CV",
-      "Academic Transcripts",
-      "GATE/NET Certificate"
-    ],
-    "applicationProcess": [
-      "Apply online via IITGN project positions portal.",
-      "Coding evaluation and technical interview for shortlisted candidates."
-    ],
-    "tags": [
-      "JRF",
-      "IIT Gandhinagar",
-      "NLP",
-      "AI",
-      "Indic Languages"
-    ],
-    "firstSeen": "2026-10-12",
-    "lastVerified": "2026-10-12",
-    "verifiedBy": "auto",
-    "confidence": 0.9
-  },
-  {
     "id": "iisertvm-project-jrf-organic-photovoltaics",
     "title": "Project JRF - Non-Fullerene Acceptors for Flexible Solar Cells",
     "section": "india",
