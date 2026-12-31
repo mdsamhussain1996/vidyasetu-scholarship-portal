@@ -1848,5 +1848,130 @@
     "lastVerified": "2026-10-12",
     "verifiedBy": "auto",
     "confidence": 0.9
+  },
+  {
+    "id": "iitb-project-jrf-energy-storage",
+    "title": "Project JRF - Sodium-Ion Battery Materials & Solid State Electrolytes",
+    "section": "india",
+    "country": "India",
+    "state": "Maharashtra",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Materials Science",
+      "Chemical Engineering",
+      "Physics",
+      "Chemistry"
+    ],
+    "targetGroup": [
+      "All Candidates",
+      "CSIR/UGC NET or GATE Qualified"
+    ],
+    "fundingAmount": "₹37,000/month + 27% HRA",
+    "amountValINR": 46990,
+    "provider": {
+      "name": "Indian Institute of Technology Bombay (IITB IRCC)",
+      "kind": "university",
+      "slug": "iit-bombay",
+      "website": "https://www.iitb.ac.in"
+    },
+    "eligibility": "M.Tech / ME in Materials / Metallurgical / Chemical Engg or M.Sc in Chemistry/Physics with valid GATE or CSIR/UGC-NET score.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-01",
+    "deadline": "2026-10-31",
+    "deadlineText": "Closes 31 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.ircc.iitb.ac.in/IRCC-Web/rnd/JobOpportunities.jsp",
+    "guidelinesLink": "https://www.ircc.iitb.ac.in/IRCC-Web/rnd/StaffRecruitment.jsp",
+    "sourceUrl": "https://www.ircc.iitb.ac.in/IRCC-Web/rnd/JobOpportunities.jsp",
+    "evidence": "IIT Bombay IRCC Job Circular: Project JRF under ANRF/SERB project on Na-ion solid electrolytes. Fellowship ₹37,000 + HRA. Last date 31 Oct 2026.",
+    "documentsRequired": [
+      "Updated CV",
+      "GATE / NET Scorecard",
+      "Degree Certificates & Transcripts",
+      "Photo ID Proof"
+    ],
+    "applicationProcess": [
+      "Visit IIT Bombay IRCC recruitment portal.",
+      "Register online against circular and fill academic qualifications.",
+      "Upload CV, GATE/NET score certificate, and experience proof.",
+      "Shortlisted candidates called for technical interview."
+    ],
+    "tags": [
+      "JRF",
+      "IIT Bombay",
+      "Energy Storage",
+      "ANRF",
+      "GATE"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
+  },
+  {
+    "id": "iisertvm-project-jrf-organic-photovoltaics",
+    "title": "Project JRF - Non-Fullerene Acceptors for Flexible Solar Cells",
+    "section": "india",
+    "country": "India",
+    "state": "Kerala",
+    "type": "university",
+    "category": "Project Position (JRF/SRF/RA)",
+    "educationLevel": [
+      "Master"
+    ],
+    "streams": [
+      "Chemistry",
+      "Polymer Science",
+      "Materials Science"
+    ],
+    "targetGroup": [
+      "CSIR/UGC NET or GATE Qualified"
+    ],
+    "fundingAmount": "₹37,000/month + 16% HRA",
+    "amountValINR": 42920,
+    "provider": {
+      "name": "Indian Institute of Science Education and Research Thiruvananthapuram (IISER TVM)",
+      "kind": "university",
+      "slug": "iiser-tvm",
+      "website": "https://www.iisertvm.ac.in"
+    },
+    "eligibility": "M.Sc in Chemistry / Polymer Chemistry with minimum 60% aggregate and valid CSIR-UGC NET or GATE qualification.",
+    "incomeLimitINR": null,
+    "openDate": "2026-10-06",
+    "deadline": "2026-10-31",
+    "deadlineText": "Closes 31 Oct 2026",
+    "recurring": false,
+    "status": "closed",
+    "dateConfidence": "confirmed",
+    "officialLink": "https://www.iisertvm.ac.in/pages/project-staff-openings",
+    "guidelinesLink": "https://www.iisertvm.ac.in/",
+    "sourceUrl": "https://www.iisertvm.ac.in/pages/project-staff-openings",
+    "evidence": "IISER TVM School of Chemistry project advertisement under DST solar energy mission. Stipend ₹37,000 + HRA. Deadline 31 Oct 2026.",
+    "documentsRequired": [
+      "CV",
+      "NET/GATE Rank Card",
+      "Degree Certificates"
+    ],
+    "applicationProcess": [
+      "Email application form and CV to PI.",
+      "Selection through online technical interview."
+    ],
+    "tags": [
+      "JRF",
+      "IISER TVM",
+      "Chemistry",
+      "Solar Cells",
+      "Materials Science"
+    ],
+    "firstSeen": "2026-10-12",
+    "lastVerified": "2026-10-12",
+    "verifiedBy": "auto",
+    "confidence": 0.9
   }
 ]
